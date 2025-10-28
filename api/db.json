@@ -1,0 +1,60 @@
+{
+    "products":[
+        {
+            "id":1,
+            "productName":"HP Notebook",
+            "categoryId":1,
+            "unitPrice":1249,
+            "quantityPerUnit":"Lorem ipsum",
+            "unitsInStock":52
+        },
+         {
+            "id":2,
+            "productName":"Soyuducu",
+            "categoryId":4,
+            "quantityPerUnit":"Lorem ipsum",
+            "unitPrice":870,
+            "unitsInStock":12
+        },
+         {
+            "id":3,
+            "productName":"Qaçış Aparatı",
+            "categoryId":3,
+            "quantityPerUnit":"Lorem ipsum",
+            "unitPrice":750,
+            "unitsInStock":24
+        },
+         {
+            "id":4,
+            "productName":"BlackView A85",
+            "categoryId":2,
+            "quantityPerUnit":"Lorem ipsum",
+            "unitPrice":600,
+            "unitsInStock":63
+        }
+    ],
+
+    "categories":[
+        {
+            "id":1,
+            "categoryName":"Notebooklar",
+            "seoUrl":"notebooklar"
+        },
+        {
+            "id":2,
+            "categoryName":"Telefonlar",
+            "seoUrl":"telefonlar"
+        },
+        {
+            "id":3,
+            "categoryName":"Oyun ve Eylence",
+            "seoUrl":"oyunveeylence"
+        },
+        {
+            "id":4,
+            "categoryName":"Məişət Texnikaları",
+            "seoUrl":"meisettexnikalari"
+        }
+    ]
+
+}
